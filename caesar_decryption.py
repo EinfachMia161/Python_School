@@ -1,4 +1,4 @@
-funk = "Rpsptxp Xpwofyr opc Kpyeclwp: Opc Lrpye hlcepe spfep Lmpyo ty Clfx 404.Old Alddhzce wlfepe AJESZY3. Gtpw Rwünv!"
+funk = "Rpsptxp Xpwofyr opc Kpyeclwp: Opc Lrpye hlcepe spfep Lmpyo ty Clfx 404. Old Alddhzce wlfepe AJESZY3. Gtpw Rwünv!"
 
 def decrypt(funk, shift):
     ergebnis = ""
@@ -13,10 +13,7 @@ def decrypt(funk, shift):
 
 print(decrypt(funk, 11))
 
-Eingabe = input("Bitte geben sie die zu verschlüsselnde Ausgabe ein.")
-shift_user = input("Bitte geben se nun den Shift an.")
-
-def encrypt(Eingabe, shift):
+def verschiebe(Eingabe, shift):
     ergebnis = ""
     for zeichen in Eingabe:
         if "A" <= zeichen <= "Z":
@@ -27,10 +24,13 @@ def encrypt(Eingabe, shift):
             ergebnis += zeichen
     return ergebnis
 
+print(verschiebe("Hallo", 3))
+print(verschiebe("Kdoor", -3))
+
 Eingabe = input("\nBitte geben Sie den zu verschlüsselnden Text ein:\n ")
 shift_user = int(input("\nBitte geben Sie nun den Shift an:\n "))
 
-print(encrypt(Eingabe, shift_user))
+print(verschiebe(Eingabe, shift_user))
 
 for schluessel in range(26):
     print(schluessel, decrypt(funk, schluessel))
