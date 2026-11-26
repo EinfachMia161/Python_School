@@ -9,11 +9,12 @@ coins = 21
 print("Es liegen", coins, "Münzen im Hort.")
 
 while coins > 1:
-    coins -= nehmen()
+    genommen = nehmen()
+    coins -= genommen
     print("Jetzt liegen noch", coins, "Münzen im Hort.")
+
+    coins -= 4 - genommen
+    print("Der Drache nimmt", 4 - genommen, "Münzen.\nEs liegen noch", coins, "Münzen im Hort.")
     if coins <= 1:
         print("Sie müssen die verfluchte Münze nehmen.")
         break
-
-    coins -= 2
-    print("Der Drache nimmt 2 Münzen.\nEs liegen noch", coins, "Münzen im Hort.")
